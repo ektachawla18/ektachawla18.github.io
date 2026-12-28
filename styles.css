@@ -855,3 +855,17 @@ body.home{background:linear-gradient(180deg,#F7EFD9,#EFE0BC)}
 .faq-item summary::after{content:"+";float:right;color:#B08D3C}
 .faq-item[open] summary::after{content:"–"}
 .faq-item p{margin:10px 0 0;color:#444}
+
+/* official project photos and videos added locally */
+.dgallery.wide img{aspect-ratio:4/3}
+.dvideo{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;margin:12px 0 8px;background:#111}
+.dvideo iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.dvideo-file{width:100%;border-radius:10px;margin:12px 0 8px;background:#111;display:block}
+
+
+/* laptop: lift Holy Homes Realty name a little into the sky */
+@media (min-width:601px){
+  .home .hero-lux .hero-eyebrow,
+  .home .hero-lux #hero-h,
+  .home .hero-lux .hero-divider{position:relative;top:-64px;}
+}
