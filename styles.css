@@ -863,8 +863,8 @@ body.home{background:linear-gradient(180deg,#F7EFD9,#EFE0BC)}
 .dvideo-file{width:100%;border-radius:10px;margin:12px 0 8px;background:#111;display:block}
 
 /* homepage background: lively gold and light brown, similar to champagne buttons, video file unchanged */
-.home .hero-img, .home .hero-vid{filter:contrast(1.14) saturate(1.08) brightness(1.02) sepia(.32) hue-rotate(-8deg) !important;}
-.home .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,214,120,.15) 0%,rgba(240,176,70,.22) 32%,rgba(120,72,28,.45) 68%,rgba(58,34,14,.72) 100%);mix-blend-mode:multiply;opacity:.85;pointer-events:none;z-index:0;}
+.home .hero-img, .home .hero-vid{filter:contrast(1.13) saturate(1.18) brightness(1.05) sepia(.26) hue-rotate(6deg) !important;}
+.home .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,228,96,.20) 0%,rgba(248,200,64,.20) 30%,rgba(132,86,24,.42) 68%,rgba(62,40,12,.74) 100%);mix-blend-mode:multiply;opacity:.84;pointer-events:none;z-index:0;}
 
 /* laptop: lift Holy Homes Realty name a little into the sky */
 @media (min-width:601px){
@@ -877,3 +877,6 @@ body.home{background:linear-gradient(180deg,#F7EFD9,#EFE0BC)}
 /* make 100+ properties listed readable on the dark brown */
 .home .hero-lux .hero-count{color:#FFF6DC !important;font-weight:600;text-shadow:0 1px 2px rgba(40,22,8,.85),0 0 8px rgba(40,22,8,.55);}
 .home .hero-lux .hero-count b{color:#FFE08A !important;-webkit-text-fill-color:#FFE08A;}
+
+/* very little white over the yellow gold */
+.home .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.10) 42%,rgba(255,255,255,.04) 72%,rgba(255,255,255,0) 100%);pointer-events:none;z-index:0;}
